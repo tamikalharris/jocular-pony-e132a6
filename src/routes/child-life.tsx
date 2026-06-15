@@ -4,9 +4,9 @@ import { TermRopCallout } from '../components/PolicyTypes'
 export const Route = createFileRoute('/child-life')({
   head: () => ({
     meta: [
-      { title: 'Child Life Insurance in Texas | Tamika Harris' },
-      { name: 'description', content: 'Child life insurance in Texas. Lock in low rates today, build cash value, and protect your child\'s future insurability. Apply online with licensed broker Tamika Harris.' },
-      { name: 'keywords', content: 'child life insurance Texas, life insurance for children, juvenile life insurance, life insurance for kids, whole life insurance children Texas' },
+      { title: 'Child Life Insurance | Tamika Harris' },
+      { name: 'description', content: 'Child life insurance to lock in low rates today, build cash value, and protect your child\'s future insurability. Licensed in multiple states. Book a consultation with broker Tamika Harris.' },
+      { name: 'keywords', content: 'child life insurance, life insurance for children, juvenile life insurance, life insurance for kids, whole life insurance children' },
     ],
   }),
   component: ChildLifePage,
@@ -30,8 +30,8 @@ const benefits = [
   },
   {
     icon: '👶',
-    title: 'Affordable Premiums',
-    desc: 'Coverage for a child can cost less per month than a streaming subscription. The younger they are, the lower the premium.',
+    title: 'Rates That Stay Low for Life',
+    desc: 'Coverage for a child locks in a low rate while they are young. The younger they are, the lower the premium they keep for life.',
   },
   {
     icon: '🎓',
@@ -75,10 +75,10 @@ function ChildLifePage() {
       <section className="bg-gradient-to-br from-green-900 via-green-800 to-teal-800 text-white py-20 px-4">
         <div className="max-w-4xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-green-700/50 border border-green-400/40 rounded-full px-4 py-1.5 text-sm mb-6">
-            👶 Child Life Insurance · Texas
+            👶 Child Life Insurance · Multiple States
           </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold mb-5 leading-tight">
-            Child Life Insurance<br />in Texas
+            Child Life Insurance
           </h1>
           <p className="text-xl text-green-100 mb-8 max-w-2xl mx-auto leading-relaxed">
             Give your child a financial head start. Lock in low rates today that stay with them for life — even if their health changes later.
@@ -132,13 +132,13 @@ function ChildLifePage() {
         <div className="max-w-3xl mx-auto">
           <h2 className="text-3xl font-bold mb-4">Start Your Child's Coverage Today</h2>
           <p className="text-gray-300 mb-6">
-            The best time to get child life insurance is now. Every year you wait, rates increase. Fill out the form and Tamika will compare options and reach out with recommendations.
+            The best time to get child life insurance is now. Every year you wait, rates increase. Book a consultation and Tamika will compare options and walk you through recommendations. Consultations are by appointment only.
           </p>
           <Link
-            to="/apply"
+            to="/book"
             className="inline-block bg-green-600 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-green-700 transition-colors"
           >
-            Apply for Child Life Insurance
+            Book a Consultation
           </Link>
           <p className="mt-4 text-gray-500 text-xs">
             Submitting this form does not guarantee approval, coverage, rates, or eligibility.

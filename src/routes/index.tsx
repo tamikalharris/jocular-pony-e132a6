@@ -4,8 +4,8 @@ import { PolicyTypesComparison } from '../components/PolicyTypes'
 export const Route = createFileRoute('/')({
   head: () => ({
     meta: [
-      { title: 'Affordable Life Insurance in Texas | Tamika Harris, Licensed Broker' },
-      { name: 'description', content: 'Compare life insurance options in Texas. Term life, whole life, child life insurance, final expense, IUL, and annuities. Apply online — no phone call required. Licensed broker Tamika Harris, RN, Navy Veteran.' },
+      { title: 'Life Insurance & Wealth Protection | Tamika Harris, Licensed Broker' },
+      { name: 'description', content: 'Compare life insurance and wealth-building options with licensed broker Tamika Harris, RN and Navy Veteran. Term life, whole life, child life insurance, final expense, IUL, and annuities. Licensed in multiple states. Consultations by appointment only.' },
     ],
   }),
   component: HomePage,
@@ -15,7 +15,7 @@ const coverageTypes = [
   {
     icon: '🛡️',
     title: 'Term Life Insurance',
-    desc: 'Affordable coverage for a set period — 10, 20, or 30 years. Great for income replacement and mortgage protection.',
+    desc: 'Straightforward coverage for a set period — 10, 20, or 30 years. Great for income replacement and mortgage protection.',
     link: '/apply',
   },
   {
@@ -79,35 +79,34 @@ function HomePage() {
           <div className="text-center lg:text-left">
             <div className="inline-flex items-center gap-2 bg-white/5 border border-amber-400/40 rounded-full px-4 py-1.5 text-sm mb-6 text-amber-200">
               <span className="w-2 h-2 bg-amber-400 rounded-full animate-pulse" />
-              Licensed Life Insurance Broker · Texas
+              Licensed Life Insurance Broker · Multiple States
             </div>
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold mb-5 leading-tight">
               Life Insurance<br />
-              <span className="bg-gradient-to-r from-amber-200 via-amber-400 to-amber-200 bg-clip-text text-transparent">Made Simple</span>
+              <span className="bg-gradient-to-r from-amber-200 via-amber-400 to-amber-200 bg-clip-text text-transparent">Done Right</span>
             </h1>
             <p className="text-xl text-blue-100 mb-4 max-w-2xl lg:mx-0 mx-auto leading-relaxed">
-              Protect your family with life insurance options that fit your needs and budget.
-              No pressure. No phone calls required.
+              Protect your family and the wealth you have worked to build, with coverage chosen around your goals — not a one-size-fits-all quote.
             </p>
             <p className="text-blue-200 mb-10 max-w-xl lg:mx-0 mx-auto">
-              I help individuals, parents, nurses, veterans, and families explore term life, whole life, child life insurance, mortgage protection, final expense, IUL, and annuities coverage.
+              I help individuals, parents, nurses, veterans, and families explore term life, whole life, child life insurance, mortgage protection, final expense, IUL, and annuities coverage. Consultations are by appointment only.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
               <Link
-                to="/apply"
+                to="/book"
                 className="bg-gradient-to-r from-amber-400 to-amber-500 text-blue-950 px-8 py-4 rounded-xl font-bold text-lg hover:from-amber-300 hover:to-amber-400 transition-colors shadow-lg shadow-amber-500/20"
+              >
+                Book a Consultation
+              </Link>
+              <Link
+                to="/apply"
+                className="border-2 border-amber-400/50 text-amber-100 px-8 py-4 rounded-xl font-semibold text-lg hover:bg-amber-400/10 transition-colors"
               >
                 Apply for Life Insurance
               </Link>
-              <Link
-                to="/iul-annuities"
-                className="border-2 border-amber-400/50 text-amber-100 px-8 py-4 rounded-xl font-semibold text-lg hover:bg-amber-400/10 transition-colors"
-              >
-                IUL & Annuities
-              </Link>
             </div>
             <p className="mt-6 text-blue-300 text-xs max-w-lg lg:mx-0 mx-auto">
-              Submitting a request does not guarantee approval, coverage, rates, or eligibility.
+              By appointment only. Submitting a request does not guarantee approval, coverage, rates, or eligibility.
             </p>
           </div>
 
@@ -126,7 +125,7 @@ function HomePage() {
       {/* Trust bar */}
       <section className="bg-gray-50 border-b border-gray-200 py-6 px-4">
         <div className="max-w-5xl mx-auto flex flex-wrap justify-center gap-6 text-sm text-gray-600">
-          {['✅ Licensed & Appointed in Texas', '🏥 RN · Navy Veteran · Life Insurance Broker', '🔒 Secure, Confidential Application', '📱 Apply Online — No Phone Call Required', '🔍 Shops Multiple Carriers for You'].map((item) => (
+          {['✅ Licensed & Appointed in Multiple States', '🏥 RN · Navy Veteran · Life Insurance Broker', '🔒 Secure, Confidential Application', '📅 Consultations By Appointment Only', '🔍 Shops Multiple Carriers for You'].map((item) => (
             <span key={item} className="font-medium">{item}</span>
           ))}
         </div>
@@ -218,16 +217,16 @@ function HomePage() {
               Meet <span className="bg-gradient-to-r from-amber-200 via-amber-400 to-amber-200 bg-clip-text text-transparent">Tamika Harris</span>
             </h2>
             <p className="text-blue-100 text-lg leading-relaxed mb-6">
-              Registered Nurse. Navy Veteran. Licensed Life Insurance Broker in Texas. I combine my background in healthcare and service with expertise in life insurance to help individuals and families make smart, informed coverage decisions.
+              Registered Nurse. Navy Veteran. Licensed Life Insurance Broker in multiple states. I combine my background in healthcare and service with expertise in life insurance to help individuals and families make smart, informed coverage decisions.
             </p>
             <p className="text-blue-200 mb-8">
               You do not have to figure it out alone. Complete the request form below, and I will review your information, compare available options, and help you apply with a carrier that may fit your situation.
             </p>
             <Link
-              to="/apply"
+              to="/book"
               className="inline-block bg-gradient-to-r from-amber-400 to-amber-500 text-blue-950 px-8 py-4 rounded-xl font-bold text-lg hover:from-amber-300 hover:to-amber-400 transition-colors shadow-lg shadow-amber-500/20"
             >
-              Start Your Life Insurance Request Today
+              Book Your Consultation
             </Link>
           </div>
         </div>
@@ -236,13 +235,13 @@ function HomePage() {
       {/* SEO keyword content (subtle) */}
       <section className="py-12 px-4 bg-white border-t border-gray-100">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-2xl font-bold mb-6 text-center">Life Insurance in Texas — Coverage for Every Stage of Life</h2>
+          <h2 className="text-2xl font-bold mb-6 text-center">Life Insurance & Wealth Protection — Coverage for Every Stage of Life</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-gray-600 text-sm leading-relaxed">
             <p>
-              Whether you are searching for <strong>affordable life insurance in Texas</strong>, coverage for your children, or protection for your mortgage, Tamika Harris can help you compare your options. As a licensed life insurance broker, she works with multiple carriers to find coverage that may fit your needs and budget — including <strong>term life insurance</strong>, <strong>whole life insurance</strong>, <strong>child life insurance</strong>, and <strong>final expense insurance</strong>.
+              Whether you are protecting your income, your children, your mortgage, or the wealth you have built, Tamika Harris can help you compare your options. As a licensed life insurance broker appointed in multiple states, she works with multiple carriers to find coverage that fits your goals — including <strong>term life insurance</strong>, <strong>whole life insurance</strong>, <strong>child life insurance</strong>, and <strong>final expense insurance</strong>.
             </p>
             <p>
-              Tamika specializes in helping <strong>life insurance for nurses</strong>, veterans, parents, and families. If you are a single mom, a healthcare worker, a veteran, or someone approaching retirement, there is a policy that may work for your situation. Use the form on the Apply page to get started — no phone call required, and you can complete your secure application online at your own pace.
+              Tamika specializes in helping <strong>nurses</strong>, veterans, parents, and families who value protecting what matters most. If you are a single mom, a healthcare worker, a veteran, or someone approaching retirement, there is a strategy that may work for your situation. Consultations are by appointment only — <Link to="/book" className="font-semibold text-blue-700 underline hover:text-blue-800">reserve your time</Link> to get started.
             </p>
           </div>
         </div>

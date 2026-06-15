@@ -4,8 +4,8 @@ import { PolicyTypesComparison } from '../components/PolicyTypes'
 export const Route = createFileRoute('/apply')({
   head: () => ({
     meta: [
-      { title: 'Apply for Life Insurance in Texas | Tamika Harris' },
-      { name: 'description', content: 'Start your life insurance request online. No phone call required. Fill out the short form and licensed broker Tamika Harris will compare options and contact you.' },
+      { title: 'Apply for Life Insurance | Tamika Harris' },
+      { name: 'description', content: 'Start your life insurance request online. Fill out the secure form and licensed broker Tamika Harris, appointed in multiple states, will compare options and follow up. Consultations by appointment only.' },
     ],
   }),
   component: ApplyPage,

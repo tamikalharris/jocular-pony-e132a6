@@ -23,7 +23,7 @@ export const policyTypes: PolicyType[] = [
     name: 'Term Life Insurance',
     tag: 'Temporary protection',
     buildsCashValue: false,
-    summary: 'The most affordable coverage. Protects you for a set period — 10, 20, or 30 years.',
+    summary: 'The most straightforward coverage. Protects you for a set period — 10, 20, or 30 years.',
     detail:
       'Pure protection for a fixed number of years. If you pass away during the term, your family receives the death benefit. Term does NOT build cash value, and if you outlive the term the coverage simply ends — you do not get anything back.',
   },
