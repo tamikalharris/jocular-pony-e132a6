@@ -1,0 +1,30 @@
+<!doctype html>
+<!--
+  Static form skeleton for Netlify's build-time form detection only.
+  This file is never shown to visitors. The live appointment form lives in
+  src/routes/book.tsx and submits to this form via AJAX (fetch to /__forms.html).
+  Every field the React form submits must be listed here, or Netlify rejects it.
+-->
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Form detection</title>
+  </head>
+  <body>
+    <form name="appointment" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="appointment" />
+      <input type="hidden" name="subject" />
+      <input type="hidden" name="calendar_link" />
+      <input name="bot-field" />
+      <input name="name" />
+      <input name="email" />
+      <input name="phone" />
+      <input name="state" />
+      <input name="topic" />
+      <input name="preferred_date" />
+      <input name="preferred_time" />
+      <textarea name="notes"></textarea>
+      <input name="tcpa_consent" />
+    </form>
+  </body>
+</html>

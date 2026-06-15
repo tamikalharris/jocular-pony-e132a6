@@ -4,9 +4,9 @@ import { TermRopCallout } from '../components/PolicyTypes'
 export const Route = createFileRoute('/parents')({
   head: () => ({
     meta: [
-      { title: 'Life Insurance for Parents in Texas | Tamika Harris' },
-      { name: 'description', content: 'Life insurance for parents and families in Texas. Protect your children\'s future with affordable term life, whole life, and family coverage plans. Apply online — no phone call required.' },
-      { name: 'keywords', content: 'life insurance for parents Texas, life insurance for families, single mom life insurance, life insurance for single parents, family life insurance Texas, affordable life insurance parents' },
+      { title: 'Life Insurance for Parents & Families | Tamika Harris' },
+      { name: 'description', content: 'Life insurance for parents and families. Protect your children\'s future with term life, whole life, and family coverage plans. Licensed in multiple states. Consultations by appointment only.' },
+      { name: 'keywords', content: 'life insurance for parents, life insurance for families, single mom life insurance, life insurance for single parents, family life insurance, life insurance for parents multiple states' },
     ],
   }),
   component: ParentsPage,
@@ -18,7 +18,7 @@ const reasons = [
   { icon: '🧒', title: 'Protect Every Child', desc: 'Coverage can extend to all your children, including adding child riders to your policy.' },
   { icon: '💼', title: 'Single Parent Protection', desc: 'If you are the sole provider, life insurance is even more critical. One income, one safety net.' },
   { icon: '❤️', title: 'Peace of Mind', desc: 'Knowing your family is covered lets you focus on being present — not worried about what-ifs.' },
-  { icon: '💰', title: 'Affordable Options', desc: 'Many parents are surprised how affordable coverage can be — especially when you apply young and healthy.' },
+  { icon: '💰', title: 'Coverage Built Around You', desc: 'Your policy is tailored to your family\'s income, goals, and the legacy you want to leave — not a generic plan.' },
 ]
 
 const scenarios = [
@@ -51,13 +51,13 @@ function ParentsPage() {
       <section className="bg-gradient-to-br from-purple-900 via-purple-800 to-blue-800 text-white py-20 px-4">
         <div className="max-w-4xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-purple-700/50 border border-purple-400/40 rounded-full px-4 py-1.5 text-sm mb-6">
-            👨‍👩‍👧‍👦 Family Coverage · Parents & Families · Texas
+            👨‍👩‍👧‍👦 Family Coverage · Parents & Families · Multiple States
           </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold mb-5 leading-tight">
-            Life Insurance<br />for Parents in Texas
+            Life Insurance<br />for Parents & Families
           </h1>
           <p className="text-xl text-purple-100 mb-8 max-w-2xl mx-auto leading-relaxed">
-            Protect the people who depend on you most. Find affordable life insurance that gives your children and family a financial safety net — no matter what.
+            Protect the people who depend on you most. Build life insurance that gives your children and family a financial safety net — no matter what.
           </p>
           <Link
             to="/apply"
@@ -109,13 +109,13 @@ function ParentsPage() {
         <div className="max-w-3xl mx-auto">
           <h2 className="text-3xl font-bold mb-4">Your Children Deserve a Safety Net</h2>
           <p className="text-gray-300 mb-6 leading-relaxed">
-            Start your life insurance request today. No phone call required. Tamika will compare options from multiple carriers and reach out with coverage recommendations that fit your family's situation.
+            Book a consultation today. Tamika will compare options from multiple carriers and walk you through coverage recommendations that fit your family's situation. Consultations are by appointment only.
           </p>
           <Link
-            to="/apply"
+            to="/book"
             className="inline-block bg-purple-600 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-purple-700 transition-colors"
           >
-            Start My Life Insurance Request
+            Book a Consultation
           </Link>
           <p className="mt-4 text-gray-500 text-xs">
             Submitting this form does not guarantee approval, coverage, rates, or eligibility.

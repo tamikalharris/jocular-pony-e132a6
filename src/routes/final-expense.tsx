@@ -4,9 +4,9 @@ import { TermRopCallout } from '../components/PolicyTypes'
 export const Route = createFileRoute('/final-expense')({
   head: () => ({
     meta: [
-      { title: 'Final Expense Insurance in Texas | Tamika Harris' },
-      { name: 'description', content: 'Final expense insurance in Texas. Cover funeral and burial costs so your family is not left with unexpected bills. No medical exam required for most plans. Apply online.' },
-      { name: 'keywords', content: 'final expense insurance Texas, burial insurance Texas, funeral insurance Texas, senior life insurance Texas, affordable final expense coverage' },
+      { title: 'Final Expense & Burial Insurance | Tamika Harris' },
+      { name: 'description', content: 'Final expense insurance to cover funeral and burial costs so your family is not left with unexpected bills. No medical exam required for most plans. Licensed in multiple states. By appointment only.' },
+      { name: 'keywords', content: 'final expense insurance, burial insurance, funeral insurance, senior life insurance, final expense coverage multiple states' },
     ],
   }),
   component: FinalExpensePage,
@@ -14,11 +14,11 @@ export const Route = createFileRoute('/final-expense')({
 
 const features = [
   { icon: '✅', title: 'No Medical Exam Required', desc: 'Most final expense policies are issued based on a short health questionnaire — no doctors\' visits, no blood draws.' },
-  { icon: '💰', title: 'Affordable Fixed Premiums', desc: 'Your premium stays the same for the life of the policy. It never increases, even as you age.' },
+  { icon: '💰', title: 'Fixed Premiums That Never Increase', desc: 'Your premium stays the same for the life of the policy. It never increases, even as you age.' },
   { icon: '⚡', title: 'Quick Approval Process', desc: 'Many final expense policies can be approved in days — not weeks. Coverage can start quickly.' },
   { icon: '🏦', title: 'Cash Value Benefit', desc: 'Like all whole life insurance, final expense policies build cash value you can borrow against if needed.' },
   { icon: '🌹', title: 'Covers More Than Funerals', desc: 'Funds can be used for any end-of-life expenses: medical bills, credit cards, or anything your family needs.' },
-  { icon: '👨‍👩‍👧', title: 'Protects Your Family', desc: 'The average funeral in Texas costs $8,000–$15,000. Final expense insurance keeps that bill from falling on your loved ones.' },
+  { icon: '👨‍👩‍👧', title: 'Protects Your Family', desc: 'The average funeral costs $8,000–$15,000. Final expense insurance keeps that bill from falling on your loved ones.' },
 ]
 
 const whoIsItFor = [
@@ -31,7 +31,7 @@ const whoIsItFor = [
 ]
 
 const costInfo = [
-  { label: 'Average funeral cost in Texas', value: '$8,000 – $15,000' },
+  { label: 'Average funeral cost', value: '$8,000 – $15,000' },
   { label: 'Typical final expense coverage amount', value: '$5,000 – $25,000' },
   { label: 'Monthly premium starting at (varies by age/health)', value: '~$30 – $100/mo' },
   { label: 'Medical exam required?', value: 'Usually No' },
@@ -44,10 +44,10 @@ function FinalExpensePage() {
       <section className="bg-gradient-to-br from-rose-900 via-rose-800 to-pink-800 text-white py-20 px-4">
         <div className="max-w-4xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-rose-700/50 border border-rose-400/40 rounded-full px-4 py-1.5 text-sm mb-6">
-            🌹 Final Expense Insurance · Texas
+            🌹 Final Expense Insurance · Multiple States
           </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold mb-5 leading-tight">
-            Final Expense<br />Insurance in Texas
+            Final Expense<br />& Burial Insurance
           </h1>
           <p className="text-xl text-rose-100 mb-8 max-w-2xl mx-auto leading-relaxed">
             Give your family the gift of peace of mind. Final expense insurance covers funeral, burial, and end-of-life costs — so your loved ones are not left with unexpected bills during an already difficult time.
@@ -80,7 +80,7 @@ function FinalExpensePage() {
       <section className="py-16 px-4">
         <div className="max-w-5xl mx-auto">
           <h2 className="text-3xl font-bold mb-3 text-center">Why Final Expense Insurance Makes Sense</h2>
-          <p className="text-gray-600 text-center mb-10 max-w-2xl mx-auto">Simple, affordable, and available to most people regardless of health status.</p>
+          <p className="text-gray-600 text-center mb-10 max-w-2xl mx-auto">Simple, dependable, and available to most people regardless of health status.</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {features.map((f) => (
               <div key={f.title} className="p-6 rounded-2xl border border-gray-200 bg-white hover:border-rose-400 hover:shadow-md transition-all">
@@ -116,13 +116,13 @@ function FinalExpensePage() {
         <div className="max-w-3xl mx-auto">
           <h2 className="text-3xl font-bold mb-4">Don't Leave Your Family With That Burden</h2>
           <p className="text-gray-300 mb-6 leading-relaxed">
-            Final expense insurance is one of the most compassionate things you can do for the people you love. Fill out the short form below and Tamika will reach out with options that fit your age, health, and budget.
+            Final expense insurance is one of the most compassionate things you can do for the people you love. Book a consultation and Tamika will walk you through options that fit your age, health, and goals. Consultations are by appointment only.
           </p>
           <Link
-            to="/apply"
+            to="/book"
             className="inline-block bg-rose-600 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-rose-700 transition-colors"
           >
-            Apply for Final Expense Coverage
+            Book a Consultation
           </Link>
           <p className="mt-4 text-gray-500 text-xs">
             Submitting this form does not guarantee approval, coverage, rates, or eligibility.

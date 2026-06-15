@@ -4,9 +4,9 @@ import { TermRopCallout } from '../components/PolicyTypes'
 export const Route = createFileRoute('/nurses')({
   head: () => ({
     meta: [
-      { title: 'Life Insurance for Nurses in Texas | Tamika Harris, RN & Licensed Broker' },
-      { name: 'description', content: 'Life insurance designed for nurses and healthcare workers in Texas. As a Registered Nurse and licensed broker, Tamika Harris understands the unique needs of healthcare professionals. Apply online today.' },
-      { name: 'keywords', content: 'life insurance for nurses Texas, life insurance for healthcare workers, life insurance RN, nurse life insurance policy, affordable life insurance nurses Texas' },
+      { title: 'Life Insurance for Nurses | Tamika Harris, RN & Licensed Broker' },
+      { name: 'description', content: 'Life insurance designed for nurses and healthcare workers. As a Registered Nurse and licensed broker in multiple states, Tamika Harris understands the unique needs of healthcare professionals. Book a consultation today.' },
+      { name: 'keywords', content: 'life insurance for nurses, life insurance for healthcare workers, life insurance RN, nurse life insurance policy, life insurance for nurses multiple states' },
     ],
   }),
   component: NursesPage,
@@ -36,7 +36,7 @@ const benefits = [
 ]
 
 const coverageTypes = [
-  { name: 'Term Life Insurance', desc: 'Affordable protection during your working years. Covers income replacement, mortgage, and family expenses.' },
+  { name: 'Term Life Insurance', desc: 'Straightforward protection during your working years. Covers income replacement, mortgage, and family expenses.' },
   { name: 'Whole Life Insurance', desc: 'Permanent coverage that builds cash value. Great for nurses who want lifelong protection.' },
   { name: 'Mortgage Protection', desc: 'Covers your home loan if you pass away — keeping your family in their home.' },
   { name: 'Final Expense Insurance', desc: 'Covers funeral and burial costs so your family is not burdened.' },
@@ -50,10 +50,10 @@ function NursesPage() {
       <section className="bg-gradient-to-br from-teal-900 via-teal-800 to-blue-800 text-white py-20 px-4">
         <div className="max-w-4xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-teal-700/50 border border-teal-400/40 rounded-full px-4 py-1.5 text-sm mb-6">
-            🩺 Specialized Coverage · Nurses & Healthcare Workers · Texas
+            🩺 Specialized Coverage · Nurses & Healthcare Workers · Multiple States
           </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold mb-5 leading-tight">
-            Life Insurance for<br />Nurses in Texas
+            Life Insurance for<br />Nurses
           </h1>
           <p className="text-xl text-teal-100 mb-8 max-w-2xl mx-auto leading-relaxed">
             From a Registered Nurse and Navy Veteran who is also a licensed life insurance broker — I understand your career, your risks, and your family's needs.
@@ -151,7 +151,7 @@ function NursesPage() {
           <div className="text-5xl mb-4">🩺🎖️</div>
           <h2 className="text-3xl font-bold mb-4">From One Healthcare Professional to Another</h2>
           <p className="text-gray-300 leading-relaxed mb-6">
-            Tamika Harris is a Registered Nurse, a Navy Veteran, and a licensed life insurance broker in Texas. She brings a unique perspective to life insurance — combining clinical knowledge with financial expertise to help nurses and healthcare workers make smart coverage decisions.
+            Tamika Harris is a Registered Nurse, a Navy Veteran, and a licensed life insurance broker in multiple states. She brings a unique perspective to life insurance — combining clinical knowledge with financial expertise to help nurses and healthcare workers make smart coverage decisions.
           </p>
           <p className="text-gray-400 mb-8 text-sm">
             You spent your career protecting others. Let Tamika help protect you and your family.
@@ -168,12 +168,12 @@ function NursesPage() {
       {/* SEO content */}
       <section className="py-12 px-4 bg-white border-t">
         <div className="max-w-4xl mx-auto text-sm text-gray-600 leading-relaxed">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Life Insurance for Nurses in Texas — What You Need to Know</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Life Insurance for Nurses — What You Need to Know</h2>
           <p className="mb-3">
-            As a nurse in Texas, you face unique considerations when it comes to <strong>life insurance for healthcare workers</strong>. Your occupation is stable and respected by most carriers, but your shift schedule, income structure (hourly vs. salary, night differentials, travel nursing contracts), and occupational health exposures can affect how carriers underwrite your policy.
+            As a nurse, you face unique considerations when it comes to <strong>life insurance for healthcare workers</strong>. Your occupation is stable and respected by most carriers, but your shift schedule, income structure (hourly vs. salary, night differentials, travel nursing contracts), and occupational health exposures can affect how carriers underwrite your policy.
           </p>
           <p>
-            Tamika Harris specializes in helping nurses find <strong>affordable life insurance in Texas</strong> — including term life, whole life, and IUL policies that fit a nurse's income and lifestyle. Whether you are an RN, LVN, CNA, travel nurse, or work in another healthcare role, complete the request form to get started. No phone call required.
+            Tamika Harris specializes in helping nurses find <strong>the right life insurance</strong> — including term life, whole life, and IUL policies that fit a nurse's income and lifestyle. Whether you are an RN, LVN, CNA, travel nurse, or work in another healthcare role, book a consultation to get started. Consultations are by appointment only.
           </p>
         </div>
       </section>

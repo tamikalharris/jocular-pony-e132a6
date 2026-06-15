@@ -7,8 +7,8 @@ export const Route = createRootRoute({
     meta: [
       { charSet: 'utf-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      { name: 'description', content: 'Affordable life insurance in Texas. Licensed life insurance broker Tamika Harris helps individuals, families, nurses, veterans, and parents find term life, whole life, child life insurance, final expense, IUL, and annuities coverage.' },
-      { title: 'Affordable Life Insurance in Texas | Tamika Harris, Licensed Broker' },
+      { name: 'description', content: 'Life insurance and wealth protection with licensed broker Tamika Harris — RN and Navy Veteran. Term life, whole life, child life insurance, final expense, IUL, and annuities for individuals and families who value protecting what they have built. Licensed in multiple states. By appointment only.' },
+      { title: 'Life Insurance & Wealth Protection | Tamika Harris, Licensed Broker' },
     ],
     links: [
       { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
@@ -26,6 +26,7 @@ const navLinks = [
   { to: '/child-life', label: 'Child Life' },
   { to: '/final-expense', label: 'Final Expense' },
   { to: '/iul-annuities', label: 'IUL & Annuities' },
+  { to: '/book', label: 'Book a Consultation', highlight: true },
   { to: '/apply', label: 'Apply Now', highlight: true },
 ]
 
@@ -107,7 +108,7 @@ function Footer() {
               </div>
               <span className="text-white font-semibold">Tamika Harris</span>
             </div>
-            <p className="text-sm leading-relaxed">Licensed Life Insurance Broker · RN · Navy Veteran · Texas</p>
+            <p className="text-sm leading-relaxed">Licensed Life Insurance Broker · RN · Navy Veteran · Licensed in Multiple States</p>
           </div>
           <div>
             <h4 className="text-white font-semibold mb-3">Coverage Types</h4>
@@ -131,7 +132,7 @@ function Footer() {
           </div>
         </div>
         <div className="border-t border-gray-800 pt-6 text-xs text-center">
-          © {new Date().getFullYear()} Tamika Harris, Licensed Life Insurance Broker. All rights reserved. · Licensed in Texas
+          © {new Date().getFullYear()} Tamika Harris, Licensed Life Insurance Broker. All rights reserved. · Licensed in Multiple States
         </div>
       </div>
     </footer>

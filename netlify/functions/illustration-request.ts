@@ -12,7 +12,7 @@ export default async function handler(req: Request) {
     return new Response(JSON.stringify({ error: 'Invalid JSON' }), { status: 400 })
   }
 
-  const { name, email, phone, age, monthlyBudget, currentSavings, notes, selectedGoal, productId } = body
+  const { name, email, phone, age, monthlyBudget, currentSavings, notes, selectedGoal, productId, tcpaConsent } = body
 
   if (!name || !email || !age || !monthlyBudget) {
     return new Response(JSON.stringify({ error: 'Missing required fields' }), { status: 400 })
@@ -30,6 +30,7 @@ Age: ${age}
 Monthly Budget: ${monthlyBudget}
 Current Savings / Rollover: ${currentSavings || 'Not provided'}
 Primary Goal: ${selectedGoal || 'Not specified'}
+Consent to Contact (TCPA): ${tcpaConsent ? 'Yes — phone, text, and email' : 'No'}
 
 Notes:
 ${notes || 'None'}

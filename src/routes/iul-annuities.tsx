@@ -5,9 +5,9 @@ import { TermRopCallout } from '../components/PolicyTypes'
 export const Route = createFileRoute('/iul-annuities')({
   head: () => ({
     meta: [
-      { title: 'IUL & Annuities in Texas | Tamika Harris, Licensed Broker' },
-      { name: 'description', content: 'Indexed Universal Life (IUL) and annuities in Texas. Grow tax-advantaged wealth, create retirement income, and protect your savings. Request a personalized illustration from licensed broker Tamika Harris.' },
-      { name: 'keywords', content: 'IUL Texas, indexed universal life insurance Texas, annuities Texas, tax-free retirement income, retirement planning Texas, wealth building life insurance' },
+      { title: 'IUL & Annuities | Tamika Harris, Licensed Broker' },
+      { name: 'description', content: 'Indexed Universal Life (IUL) and annuities. Grow tax-advantaged wealth, create retirement income, and protect your savings. Licensed in multiple states. Request a personalized illustration from broker Tamika Harris.' },
+      { name: 'keywords', content: 'IUL, indexed universal life insurance, annuities, tax-free retirement income, retirement planning, wealth building life insurance' },
     ],
   }),
   component: IULAnnuitiesPage,
@@ -94,6 +94,7 @@ const rolloverChecklist = [
 function IULForm({ productId }: { productId: string }) {
   const [submitted, setSubmitted] = useState(false)
   const [selectedGoal, setSelectedGoal] = useState('')
+  const [consent, setConsent] = useState(false)
   const [form, setForm] = useState({
     name: '',
     email: '',
@@ -110,11 +111,12 @@ function IULForm({ productId }: { productId: string }) {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
+    if (!consent) return
     try {
       await fetch('/api/illustration-request', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...form, selectedGoal, productId }),
+        body: JSON.stringify({ ...form, selectedGoal, productId, tcpaConsent: consent }),
       })
     } catch {
       // Fail silently — show confirmation regardless
@@ -270,9 +272,27 @@ function IULForm({ productId }: { productId: string }) {
         now — once you're approved, Tamika will review the final illustration with you before you sign anything.
       </div>
 
+      {/* TCPA consent — required */}
+      <div className="bg-gray-50 border border-gray-200 rounded-xl p-4">
+        <label className="flex items-start gap-3 cursor-pointer">
+          <input
+            type="checkbox"
+            name="tcpaConsent"
+            required
+            checked={consent}
+            onChange={(e) => setConsent(e.target.checked)}
+            className="mt-1 h-5 w-5 shrink-0 rounded border-gray-300 text-blue-700 focus:ring-blue-500"
+          />
+          <span className="text-xs text-gray-600 leading-relaxed">
+            <strong className="text-gray-800">Consent to contact (required).</strong> By checking this box, I give Tamika Harris and her agency express permission to contact me at the phone number and email address provided — including by phone call, text message (SMS), and email — regarding life insurance and related financial products. I understand these communications may be made using automated technology, that consent is not a condition of any purchase, that message and data rates may apply, and that I can opt out at any time by replying STOP or asking to be removed.
+          </span>
+        </label>
+      </div>
+
       <button
         type="submit"
-        className="w-full bg-blue-700 text-white py-4 rounded-xl font-bold text-lg hover:bg-blue-800 transition-colors"
+        disabled={!consent}
+        className="w-full bg-blue-700 text-white py-4 rounded-xl font-bold text-lg hover:bg-blue-800 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
       >
         Request My Illustration →
       </button>
@@ -293,10 +313,10 @@ function IULAnnuitiesPage() {
       <section className="bg-gradient-to-br from-indigo-900 via-indigo-800 to-blue-800 text-white py-20 px-4">
         <div className="max-w-4xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-indigo-700/50 border border-indigo-400/40 rounded-full px-4 py-1.5 text-sm mb-6">
-            📈 IUL & Annuities · Wealth Building · Texas
+            📈 IUL & Annuities · Wealth Building · Multiple States
           </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold mb-5 leading-tight">
-            IUL & Annuities<br />in Texas
+            IUL & Annuities
           </h1>
           <p className="text-xl text-indigo-100 mb-4 max-w-2xl mx-auto leading-relaxed">
             Build tax-advantaged wealth, protect your retirement savings, and create income you can never outlive.
